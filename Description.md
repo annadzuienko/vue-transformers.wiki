@@ -26,7 +26,11 @@ Local Development
 `cd vue-transformers`
 `npm install`
 `npm run dev`
+***
+
 
 **Production Build**
 `bash`
 `npm run build`
+***
+
