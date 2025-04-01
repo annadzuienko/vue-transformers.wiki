@@ -1,6 +1,8 @@
 This project is a technical assignment for the Senior Frontend Software Engineer position.
 It is a fully working web application that visualizes transformer asset data from a JSON dataset.
 
+***
+
 
 **Tech Stack**
 * Vue 3 + TypeScript
