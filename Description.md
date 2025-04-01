@@ -9,6 +9,7 @@ It is a fully working web application that visualizes transformer asset data fro
 * Vite
 * Docker
 
+
 🎯 **Features**
 * Display transformer list in a table
 * Implemented Search by Name, Region, Health — persisted in localStorage
@@ -19,18 +20,18 @@ It is a fully working web application that visualizes transformer asset data fro
 * Clear Table State button & Clear Chart State button
 * Docker-ready
 
+
 📥 **Installation & Running**
-Local Development
-> bash
 > git clone https://github.com/yourname/vue-transformers.git
+
 > cd vue-transformers
+
 > npm install
+
 > npm run dev
 
 
 
 **Production Build**
-> bash
 > npm run build
-***
 
