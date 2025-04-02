@@ -24,7 +24,7 @@ It is a fully working web application that visualizes transformer asset data fro
 
 
 📥 **Installation & Running**
-> git clone https://github.com/yourname/vue-transformers.git
+> git clone https://github.com/annadzuienko/vue-transformers.git
 
 > cd vue-transformers
 
